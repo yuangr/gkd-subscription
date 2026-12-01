@@ -1,7 +1,7 @@
 {
   "id": 6670,
   "name": "id667+定制增强版 (yuangr)",
-  "version": 64901,
+  "version": 65001,
   "author": "yuangr",
   "checkUpdateUrl": "./gkd.version.json5",
   "supportUri": "https://github.com/yuangr/gkd-subscription",
@@ -123,8 +123,8 @@
         {
           "key": 1,
           "anyMatches": [
-            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-            "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
+            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
+            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
           ],
           "snapshotUrls": [
             "https://i.gkd.li/i/19685971",
@@ -132,7 +132,23 @@
             "https://i.gkd.li/i/20262130",
             "https://i.gkd.li/i/20768349",
             "https://i.gkd.li/i/20883248",
-            "https://i.gkd.li/i/23549504"
+            "https://i.gkd.li/i/23549504",
+            "https://i.gkd.li/i/30968922",
+            "https://i.gkd.li/i/34136348",
+            "https://i.gkd.li/i/34367435",
+            "https://i.gkd.li/i/35538338",
+            "https://i.gkd.li/i/31332983"
+          ]
+        },
+        {
+          "key": 2,
+          "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount=5][parent.desc=\"virtualNode\"] >4 [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\"][visibleToUser=true]",
+          "snapshotUrls": [
+            "https://i.gkd.li/i/32141142",
+            "https://i.gkd.li/i/32436976",
+            "https://i.gkd.li/i/32437199",
+            "https://i.gkd.li/i/35126957",
+            "https://i.gkd.li/i/33348748"
           ]
         }
       ],
@@ -18072,6 +18088,19 @@
               "exampleUrls": "https://e.gkd.li/6559f724-c2e9-4f29-b13e-474ff78ead5d"
             }
           ]
+        },
+        {
+          "key": 35,
+          "name": "全屏广告-视频暂停时的广告",
+          "desc": "x掉",
+          "rules": [
+            {
+              "activityIds": "com.bilibili.ship.theseus.detail.UnitedBizDetailsActivity",
+              "matches": "@[clickable=true] > [desc=\"关闭暂停页\"] + Button",
+              "snapshotUrls": "https://i.gkd.li/i/35617837",
+              "exampleUrls": "https://e.gkd.li/6caaac84-332b-4027-8f43-28cbf717c409"
+            }
+          ]
         }
       ]
     },
@@ -24958,10 +24987,13 @@
               "name": "小说阅读页",
               "activityIds": ".reader.ui.ReaderActivity",
               "matches": [
-                "[text=\"开启推送通知\"][visibleToUser=true]",
+                "[text=\"开启推送提醒\" || text=\"开启推送通知\"][visibleToUser=true]",
                 "[text=\"取消\"][visibleToUser=true]"
               ],
-              "snapshotUrls": "https://i.gkd.li/i/27190449"
+              "snapshotUrls": [
+                "https://i.gkd.li/i/27190449",
+                "https://i.gkd.li/i/35578824"
+              ]
             },
             {
               "key": 2,
@@ -33547,6 +33579,34 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/35119491",
               "exampleUrls": "https://e.gkd.li/3c25da6d-bc0d-420d-9362-c8bb1edf322b"
+            }
+          ]
+        },
+        {
+          "key": 11,
+          "name": "功能类-[上滑]继续看短剧",
+          "desc": "出现 广告 时上滑跳过, ①读秒结束后[上滑]",
+          "rules": [
+            {
+              "key": 1,
+              "name": "①读秒结束后[上滑]",
+              "fastQuery": true,
+              "swipeArg": {
+                "start": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight * 0.7"
+                },
+                "end": {
+                  "x": "screenWidth/2",
+                  "y": "screenHeight * 0.3"
+                },
+                "duration": 200
+              },
+              "activityIds": "com.yxcorp.gifshow.detail.PhotoDetailActivity",
+              "matches": "[text=\"上滑继续观看短剧\"][visibleToUser=true]",
+              "snapshotUrls": "https://i.gkd.li/i/35619315",
+              "excludeSnapshotUrls": "https://i.gkd.li/i/35619320",
+              "exampleUrls": "https://e.gkd.li/f5557427-9a17-4a7c-82de-d2d3ebdcfa9d"
             }
           ]
         }
@@ -43749,11 +43809,12 @@
               "actionMaximum": 1,
               "resetMatch": "app",
               "activityIds": "com.taobao.tao.welcome.Welcome",
-              "matches": "@ImageView[desc=\"图片\"][childCount=0][clickable=true][visibleToUser=true][width<180&&height<180] <<n [vid=\"poplayer_native_state_id\"]",
+              "matches": "@ImageView[desc=\"图片\" || desc=\"关闭按钮\"][childCount=0][clickable=true][visibleToUser=true][width<180 && height<180] <<n [vid=\"poplayer_native_state_id\"]",
               "exampleUrls": "https://e.gkd.li/5c77eaf1-b4dc-48c9-96af-131ae9644ffa",
               "snapshotUrls": [
                 "https://i.gkd.li/i/18218537",
-                "https://i.gkd.li/i/20277438"
+                "https://i.gkd.li/i/20277438",
+                "https://i.gkd.li/i/35575970"
               ]
             },
             {
@@ -47945,6 +48006,20 @@
               "key": 1,
               "name": "铁粉关系",
               "matches": "[vid=\"ivTipIcon\"] + [vid=\"tvTipMsg\"][text*=\"铁粉关系\" && text$=\"查看详情\"][visibleToUser=true] + [vid=\"ivClose\"][clickable=true]"
+            }
+          ]
+        },
+        {
+          "key": 31,
+          "name": "全屏广告-连续签到弹窗",
+          "desc": "用户任务中心, 点击x掉弹窗",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".browser.WeiboBrowser",
+              "matches": "@TextView <3 View < View <2 WebView[text=\"用户任务中心\"] < WebView < [vid=\"webview_container\"]",
+              "snapshotUrls": "https://i.gkd.li/i/35618150",
+              "exampleUrls": "https://e.gkd.li/d1c32315-a360-440d-8a87-d0e810a01377"
             }
           ]
         }
