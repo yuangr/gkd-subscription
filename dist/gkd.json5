@@ -1,7 +1,7 @@
 {
   "id": 6670,
   "name": "id667+定制增强版 (yuangr)",
-  "version": 65601,
+  "version": 65701,
   "author": "yuangr",
   "checkUpdateUrl": "./gkd.version.json5",
   "supportUri": "https://github.com/yuangr/gkd-subscription",
@@ -25420,7 +25420,7 @@
               ],
               "matches": [
                 "[id=\"android:id/content\"][height>prev.height.plus(100)] >n [id=\"android:id/content\"][height>500]",
-                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"])"
+                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"][visibleToUser=true])"
               ],
               "snapshotUrls": [
                 "https://i.gkd.li/i/35147917",
