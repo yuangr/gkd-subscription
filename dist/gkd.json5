@@ -1,7 +1,7 @@
 {
   "id": 6670,
   "name": "id667+定制增强版 (yuangr)",
-  "version": 66101,
+  "version": 66201,
   "author": "yuangr",
   "checkUpdateUrl": "./gkd.version.json5",
   "supportUri": "https://github.com/yuangr/gkd-subscription",
@@ -18838,6 +18838,13 @@
               "activityIds": "com.taobao.cainiao.logistic.ui.view.LogisticDetailActivity",
               "matches": "@Image[clickable=true][width<100 && height<100] +3 * > [childCount=0][text=\"开心收下\"] <<n [vid=\"browser_fragment_layout\"]",
               "snapshotUrls": "https://i.gkd.li/i/28173171"
+            },
+            {
+              "key": 9,
+              "fastQuery": true,
+              "activityIds": "com.taobao.cainiao.logistic.ui.view.LogisticDetailActivity",
+              "matches": "@Image[clickable=true][childCount=0][visibleToUser=true] + View > [childCount=0][text=\"超时享\"] <<n [vid=\"browser_fragment_layout\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36297860"
             }
           ]
         },
@@ -53058,13 +53065,13 @@
           "key": 1,
           "name": "全屏广告-弹窗广告",
           "desc": "点击关闭",
-          "matchTime": 10000,
-          "actionMaximum": 1,
-          "resetMatch": "app",
           "rules": [
             {
               "key": 0,
               "fastQuery": true,
+              "matchTime": 10000,
+              "actionMaximum": 1,
+              "resetMatch": "app",
               "activityIds": [
                 "com.xiaomi.shop2.activity.MainActivity",
                 ".plugin.homepage.utils.AdDialog"
@@ -53078,9 +53085,19 @@
             {
               "key": 1,
               "fastQuery": true,
+              "matchTime": 10000,
+              "actionMaximum": 1,
+              "resetMatch": "app",
               "activityIds": "com.xiaomi.shop2.activity.MainActivity",
               "matches": "@ImageView[clickable=true][childCount=0][visibleToUser=true] <2 FrameLayout[childCount=2] < [id=\"android:id/content\"]",
               "snapshotUrls": "https://i.gkd.li/i/22550140"
+            },
+            {
+              "key": 2,
+              "fastQuery": true,
+              "activityIds": "com.xiaomi.miot.store.mirn.RNMainActivity",
+              "matches": "@ImageView[childCount=0][visibleToUser=true] - ViewGroup > [text=\"恭喜您获得\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36286431"
             }
           ]
         },
