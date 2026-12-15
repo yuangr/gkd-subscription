@@ -1,7 +1,7 @@
 {
   "id": 6670,
   "name": "id667+定制增强版 (yuangr)",
-  "version": 66201,
+  "version": 66401,
   "author": "yuangr",
   "checkUpdateUrl": "./gkd.version.json5",
   "supportUri": "https://github.com/yuangr/gkd-subscription",
@@ -1687,14 +1687,15 @@
           "matches": [
             "[text*=\"内测\" || text*=\"测试版\" || text*=\"新版\" || text*=\"更新\" || text*=\"升级\" || text*=\"体验\" || text*=\"內測\" || text*=\"測試版\" || text*=\"升級\" || text*=\"體驗\" || text*=\"Update\" || text*=\"Upgrade\" || text*=\"Experience\"][text!*=\"自动\" && text!*=\"自動\" && text!*=\"成功\" && text!*=\"失败\" && text!*=\"失敗\" && text!*=\"检查更新\" && text!*=\"检测更新\" && text!*=\"卸载\" && name!$=\"EditText\"][childCount=0][visibleToUser=true]",
             "[text*=\"更新\" || text*=\"下载\" || text*=\"安装\" || text*=\"升级\" || text*=\"查看\" || text*=\"体验\" || text*=\"确定\" || text*=\"确认\" || text*=\"应用市场\"][text.length<6][childCount=0][visibleToUser=true]",
-            "([text*=\"不再提醒\" || text$=\"再说\" || text$=\"拒绝\" || text$=\"再想想\" || text*=\"再看看\" || text^=\"忽略\" || text^=\"暂不\" || text^=\"放弃\" || text^=\"取消\" || text$=\"不要\" || text$=\"再說\" || text$=\"暫不\" || text$=\"拒絕\" || text*=\"稍后\" || text^=\"关闭\" || text$=\"Later\" || text^=\"Ignore\" || text^=\"Not now\" || text^=\"Cancel\"][!(text*=\"取消\"&&text*=\"忽略\")][text.length<6][childCount=0][visibleToUser=true]) || ([vid=\"closeIv\" || vid=\"iv_close\" || vid=\"iv_cancel\" || vid=\"close\" || vid=\"Close\" || vid=\"img_close\" || vid=\"btn_close\" || vid=\"ivCancel\" || vid=\"tvCancel\" || vid=\"cancel\" || vid=\"Cancel\" || vid=\"ivClose\" || vid=\"imgClose\" || vid=\"iv_negative\" || vid=\"update_close_icon\" || vid=\"btn_skip_update\" || vid=\"dialog_close\" || vid=\"im_dismiss\"][childCount=0][visibleToUser=true])"
+            "([text*=\"不再提醒\" || text$=\"再说\" || text$=\"拒绝\" || text$=\"再想想\" || text*=\"再看看\" || text^=\"忽略\" || text^=\"暂不\" || text^=\"放弃\" || text^=\"取消\" || text$=\"不要\" || text$=\"再說\" || text$=\"暫不\" || text$=\"拒絕\" || text*=\"稍后\" || text^=\"关闭\" || text$=\"Later\" || text^=\"Ignore\" || text^=\"Not now\" || text^=\"Cancel\"][!(text*=\"取消\"&&text*=\"忽略\")][text.length<6][childCount=0][visibleToUser=true]) || ([vid=\"closeIv\" || vid=\"iv_close\" || vid=\"iv_cancel\" || vid=\"close\" || vid=\"Close\" || vid=\"img_close\" || vid=\"btn_close\" || vid=\"ivCancel\" || vid=\"tvCancel\" || vid=\"cancel\" || vid=\"Cancel\" || vid=\"ivClose\" || vid=\"imgClose\" || vid=\"iv_negative\" || vid=\"update_close_icon\" || vid=\"btn_skip_update\" || vid=\"dialog_close\" || vid=\"im_dismiss\" || vid=\"update_cancel_tv\"][childCount=0][visibleToUser=true])"
           ],
           "snapshotUrls": [
             "https://i.gkd.li/i/24158267",
             "https://i.gkd.li/i/27428213",
             "https://i.gkd.li/i/27470927",
             "https://i.gkd.li/i/32878161",
-            "https://i.gkd.li/i/30968619"
+            "https://i.gkd.li/i/30968619",
+            "https://i.gkd.li/i/36363080"
           ],
           "excludeSnapshotUrls": [
             "https://i.gkd.li/i/17710149",
@@ -11742,6 +11743,25 @@
       ]
     },
     {
+      "id": "com.ai.venice",
+      "name": "Venice AI",
+      "groups": [
+        {
+          "key": 1,
+          "name": "局部广告",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".MainActivity",
+              "matches": "SvgView < @Button[desc=\"关闭\"][clickable=true] + Button[clickable=true] > [text=\"去探索\"][clickable=false][visibleToUser=true]",
+              "snapshotUrls": "https://i.gkd.li/i/36310728",
+              "exampleUrls": "https://e.gkd.li/b03d0703-7544-452f-b565-e1176903d9e8"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mark.via",
       "name": "Via",
       "groups": [
@@ -17602,7 +17622,7 @@
               ]
             },
             {
-              "key": 4,
+              "key": 3,
               "activityIds": [
                 ".MainActivityV2",
                 "com.bilibili.vip.web.VipWebActivity"
@@ -17615,6 +17635,12 @@
               ],
               "excludeSnapshotUrls": "https://i.gkd.li/i/34777480",
               "exampleUrls": "https://e.gkd.li/41a7f3ae-c01d-4f1e-a90a-5fefa4606393"
+            },
+            {
+              "key": 4,
+              "activityIds": "com.bilibili.vip.web.VipWebActivity",
+              "matches": "@Button[desc=\"收起收银台\"] -2 [index=0][text*=\"套餐\"] < View < AlertDialog < View <5 View < WebView < WebView < [vid=\"webview\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36318508"
             },
             {
               "key": 5,
@@ -22391,14 +22417,54 @@
             {
               "activityIds": [
                 "com.ss.android.ugc.aweme.main.MainActivity",
-                "com.bytedance.locallife.page.pdp.LifePdpActivity"
+                "com.bytedance.locallife.page.pdp.LifePdpActivity",
+                "com.android.ttcjpaysdk.base.ui.dialog.CJPayLynxStandardKeepActivity"
               ],
               "matches": "[visibleToUser=true][desc^=\"放弃支付\"]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/30941609",
-                "https://i.gkd.li/i/31027911"
+                "https://i.gkd.li/i/31027911",
+                "https://i.gkd.li/i/35936491"
               ],
               "exampleUrls": "https://e.gkd.li/f93e7986-a67c-4f9f-a553-82d683a0d42e"
+            }
+          ]
+        },
+        {
+          "key": 2,
+          "name": "功能类-选择[继续支付]",
+          "desc": "(⚠️与上一条规则互斥,不要同时启用) 点击[继续支付]",
+          "rules": [
+            {
+              "activityIds": [
+                "com.ss.android.ugc.aweme.main.MainActivity",
+                "com.bytedance.locallife.page.pdp.LifePdpActivity",
+                "com.android.ttcjpaysdk.base.ui.dialog.CJPayLynxStandardKeepActivity"
+              ],
+              "matches": "[visibleToUser=true][desc^=\"继续支付\"]",
+              "snapshotUrls": [
+                "https://i.gkd.li/i/30941609",
+                "https://i.gkd.li/i/31027911",
+                "https://i.gkd.li/i/35936491"
+              ],
+              "exampleUrls": "https://e.gkd.li/f93e7986-a67c-4f9f-a553-82d683a0d42e"
+            }
+          ]
+        },
+        {
+          "key": 3,
+          "name": "功能类-自动[确认切换]支付方式",
+          "desc": "坐标点击[仍要切换]",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.android.ttcjpaysdk.base.ui.dialog.CJPayLynxStandardKeepActivity",
+              "position": {
+                "left": "width * 0.2443",
+                "top": "height * 0.8514"
+              },
+              "matches": "@ViewGroup[visibleToUser=true][height<700][childCount=0] -2 ScrollView[width=getPrev(3).width] < FrameLayout[childCount=3] < * < * < [id=\"android:id/content\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36275739"
             }
           ]
         }
@@ -37828,6 +37894,7 @@
         {
           "key": 9,
           "name": "功能类-多多视频每日自动签到",
+          "desc": "①点击[领取今日现金] ②点击[明日再来领]",
           "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
@@ -37839,22 +37906,27 @@
           "rules": [
             {
               "key": 0,
-              "name": "①自动签到",
+              "name": "①点击[领取今日现金]",
               "matches": "@[clickable=true] >(1,2) [text=\"领取今日现金\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/13201422",
                 "https://i.gkd.li/i/13372677",
                 "https://i.gkd.li/i/35172532"
-              ]
+              ],
+              "exampleUrls": "https://e.gkd.li/eca9b6c7-2bde-4169-b647-0ec0993b2944"
             },
             {
+              "key": 1,
               "preKeys": [
                 0
               ],
-              "key": 1,
-              "name": "②签到后关闭弹窗",
-              "matches": "@[clickable=true] >(1,2) [text=\"明日继续来领\"][visibleToUser=true]",
-              "snapshotUrls": "https://i.gkd.li/i/13205634"
+              "name": "②点击[明日再来领]",
+              "matches": "@[clickable=true] >(1,2) [text=\"明日继续来领\" || text^=\"明日再来领\"][visibleToUser=true]",
+              "snapshotUrls": [
+                "https://i.gkd.li/i/13205634",
+                "https://i.gkd.li/i/36318862"
+              ],
+              "exampleUrls": "https://e.gkd.li/09494c02-cc8c-469b-83be-35d12fb64d33"
             }
           ]
         },
@@ -39361,9 +39433,9 @@
               "key": 3,
               "name": "0.01开通7天VIP",
               "action": "clickCenter",
-              "anyMatches": [
+              "matches": [
                 "@View[childCount=2][index=1] >2 [text$=\"天体验卡\" || text^=\"VIP\"][visibleToUser=true]",
-                "@[text$=\"天体验卡\" || text^=\"VIP\" || desc$=\"天体验卡\" || desc^=\"VIP\"][visibleToUser=true] < [index=parent.childCount.minus(1)] <n * <2 [childCount=2] <<5 [id=\"android:id/content\"]"
+                "[text$=\"天体验卡\" || text^=\"VIP\" || desc$=\"天体验卡\" || desc^=\"VIP\"][visibleToUser=true] < [index=parent.childCount.minus(1)] <n @* <2 [childCount=2] <<5 [id=\"android:id/content\"]"
               ],
               "position": {
                 "left": "width * 0.90",
@@ -41765,6 +41837,23 @@
               ],
               "snapshotUrls": "https://i.gkd.li/i/35801537",
               "exampleUrls": "https://e.gkd.li/baf70a8b-a8e6-413f-b523-f35e6b323d3c"
+            }
+          ]
+        },
+        {
+          "key": 9,
+          "name": "通知提示-VIVO-关闭超级守护弹窗",
+          "desc": "安装完成后弹出窗口(关闭此功能状态下)",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".NewInstallInstalling",
+              "matches": [
+                "[vid=\"iv_super_guard_guide_image\"] + [vid=\"tv_super_guard_guide_title\"][visibleToUser=true]",
+                "[vid=\"vbutton_title\"] <<2 @Button[clickable=true][desc!=null] <2 [vid=\"buttonbarPanel\"]"
+              ],
+              "snapshotUrls": "https://i.gkd.li/i/36364066",
+              "exampleUrls": "https://e.gkd.li/7a3e26e9-09a1-4237-b987-18e16d46d93a"
             }
           ]
         }
@@ -51116,6 +51205,19 @@
               "snapshotUrls": "https://i.gkd.li/i/13363042"
             }
           ]
+        },
+        {
+          "key": 3,
+          "name": "功能类-评论区自动展开更多回复",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".activity.recipe.RecipeDetailActivity",
+              "matches": "[vid=\"expand_more_comment\"][clickable=true]",
+              "snapshotUrls": "https://i.gkd.li/i/36310418",
+              "exampleUrls": "https://e.gkd.li/b6641583-ab59-42e0-abef-cadb21aad0e6"
+            }
+          ]
         }
       ]
     },
@@ -52828,6 +52930,38 @@
               "exampleUrls": "https://e.gkd.li/515fd995-ed06-4508-b1fb-a55cdd8c7888"
             }
           ]
+        },
+        {
+          "key": 21,
+          "name": "评价提示-评论区满意度询问",
+          "desc": "这篇笔记下评论区满意度？-> x掉",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": "com.xingin.matrix.notedetail.NoteDetailActivity",
+              "matches": "ImageView[vid=null][text=null][desc=null] < @[clickable=true][width<55 && height<55] - * >2 [childCount=5] - TextView[text$=\"评论区满意吗？\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36310228",
+              "exampleUrls": "https://e.gkd.li/b7c9d1e0-d889-42d8-9365-625c5a5ef08d"
+            }
+          ]
+        },
+        {
+          "key": 22,
+          "name": "功能类-自动展开系统折叠评论",
+          "desc": "展开疑似广告、不友好、无意义内容",
+          "actionMaximum": 2,
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": [
+                "com.xingin.matrix.notedetail.NoteDetailActivity",
+                "com.xingin.matrix.detail.activity.DetailFeedActivity"
+              ],
+              "matches": "@ViewGroup[clickable=true][childCount=3] > ImageView[vid=\"foldIconView\"] + [vid=\"foldTitleTV\"] + [vid=\"foldDescTV\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36310228",
+              "exampleUrls": "https://e.gkd.li/b7c9d1e0-d889-42d8-9365-625c5a5ef08d"
+            }
+          ]
         }
       ]
     },
@@ -53098,6 +53232,13 @@
               "activityIds": "com.xiaomi.miot.store.mirn.RNMainActivity",
               "matches": "@ImageView[childCount=0][visibleToUser=true] - ViewGroup > [text=\"恭喜您获得\"]",
               "snapshotUrls": "https://i.gkd.li/i/36286431"
+            },
+            {
+              "key": 3,
+              "fastQuery": true,
+              "activityIds": "com.xiaomi.shop2.activity.MainActivity",
+              "matches": "ViewGroup[clickable=true][childCount=0] + ViewGroup + ImageView[childCount=0][visibleToUser=true] + @ImageView[childCount=0][visibleToUser=true][width<180 && height<180] <4 ViewGroup[childCount=4] < ViewGroup < FrameLayout < FrameLayout < FrameLayout < [vid=\"layout_root\"]",
+              "snapshotUrls": "https://i.gkd.li/i/36384542"
             }
           ]
         },
@@ -67564,11 +67705,15 @@
             {
               "key": 2,
               "fastQuery": true,
-              "activityIds": "com.zm.wfsdk.core.activity.WfInterstitialActivity",
-              "matches": "@[vid=\"wf_interstitial_close_iv\"] < * >5 [vid=\"wf_interstitial_action_tv\"]",
+              "activityIds": [
+                "com.zm.wfsdk.core.activity.WfInterstitialActivity",
+                "com.zm.adxsdk.core.activity.WfTranslucentNoTitleActivity"
+              ],
+              "matches": "@[clickable=true][id*=\"close\"] + [visibleToUser=true] >4 [text=\"摇动或点击图片\" || text*=\"第三方应用\"]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/14927523",
-                "https://i.gkd.li/i/15320417"
+                "https://i.gkd.li/i/15320417",
+                "https://i.gkd.li/i/36320353"
               ]
             },
             {
@@ -67609,27 +67754,39 @@
         },
         {
           "key": 4,
-          "name": "局部广告-连接WiFi界面右侧悬浮广告",
+          "name": "局部广告-右侧悬浮广告",
           "rules": [
             {
               "key": 0,
               "fastQuery": true,
-              "activityIds": "com.wifitutu.ui.main.MainActivity",
+              "activityIds": [
+                "com.wifitutu.ui.main.MainActivity",
+                "com.wifitutu.ui.main.HomeMainActivity"
+              ],
               "matches": "[vid=\"img_close\"]",
-              "snapshotUrls": "https://i.gkd.li/i/15284722"
+              "snapshotUrls": [
+                "https://i.gkd.li/i/15284722",
+                "https://i.gkd.li/i/36319636"
+              ]
             }
           ]
         },
         {
           "key": 5,
-          "name": "局部广告-[我的]界面广告卡片",
+          "name": "局部广告",
           "rules": [
             {
               "key": 0,
               "fastQuery": true,
-              "activityIds": "com.wifitutu.ui.main.MainActivity",
+              "activityIds": [
+                "com.wifitutu.ui.main.MainActivity",
+                "com.wifitutu.ui.main.HomeMainActivity"
+              ],
               "matches": "[vid=\"native_express_ad_close\"]",
-              "snapshotUrls": "https://i.gkd.li/i/15284730"
+              "snapshotUrls": [
+                "https://i.gkd.li/i/15284730",
+                "https://i.gkd.li/i/36319636"
+              ]
             }
           ]
         }
